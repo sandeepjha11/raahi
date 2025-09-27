@@ -1,4 +1,22 @@
+# Environment variables
 .env
-.venc
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Log files
+logs/
 *.log
